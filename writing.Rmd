@@ -12,6 +12,8 @@ output:
 
 ### Peer-Reviewed Articles
 
+* Ryan Larson. ["The Causal Packaging Effects of Punishment for First-Time Felony Holders."](pubs/larson_27_ssr.pdf) *Social Science Research* 141: 103465. 
+
 * Ryan P. Larson, Robert Stewart, Veronica Horowitz, and Christopher Uggen. [“The Racialized Packaging of Punishment: An Instrumental Variables Approach to Incarceration, Probation, and Monetary Sanctions.”](pubs/larson_etal_26_crim.pdf) *Criminology*. Published online 11 Apr 2026.
 
 * Maryam Tanveer, Ryan Larson, N. Jeanie Santaularia, Christopher Robertson, and Christopher Uggen. [“Temporal Exposure to Police-Involved Shootings and the Incidence of Mental Health Conditions in Minneapolis, Minnesota.”](pubs/tanveer_etal_26.pdf) *Journal of Urban Health*. Published online 14 May 2026.
